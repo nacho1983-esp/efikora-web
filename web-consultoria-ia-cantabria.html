@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316211b'/%3E%3Cpath d='M32 10 L36.5 27.5 L54 32 L36.5 36.5 L32 54 L27.5 36.5 L10 32 L27.5 27.5 Z' fill='%2335c287'/%3E%3C/svg%3E" />
+<title>Consultor IA para pymes en Cantabria y online | Efikora</title>
+<meta name="description" content="Consultoría IA para pymes poco digitalizadas: atención al cliente por WhatsApp, presupuestos y seguimiento comercial, captación en Google y formación IA para tu equipo. Precios publicados, presupuesto cerrado y sin permanencia. Presencial en Torrelavega y Santander; online en toda España." />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="es_ES" />
+<meta property="og:title" content="IA práctica para pymes | Efikora" />
+<meta property="og:description" content="Consultor IA para negocios tradicionales: vender más y perder menos tiempo, sin humo ni jerga. Presencial en Cantabria y online en toda España. Precios publicados y presupuesto cerrado." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="IA práctica para pymes | Efikora" />
+<meta name="twitter:description" content="Atención al cliente, presupuestos, seguimiento comercial y formación IA para pymes. Presencial en Cantabria, online en toda España. Precios publicados, sin permanencia." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Efikora",
+  "description": "Consultoría IA para pymes poco digitalizadas, presencial en Cantabria y online en toda España: atención al cliente, presupuestos y seguimiento comercial, captación básica y formación IA para equipos.",
+  "areaServed": [
+    { "@type": "City", "name": "Torrelavega" },
+    { "@type": "City", "name": "Santander" },
+    { "@type": "AdministrativeArea", "name": "Cantabria" },
+    { "@type": "Country", "name": "España" }
+  ],
+  "founder": { "@type": "Person", "name": "Nacho Prieto Junco", "jobTitle": "Director de eCommerce y Marketing" },
+  "priceRange": "€€",
+  "knowsAbout": ["Inteligencia artificial para pymes", "Automatización de atención al cliente", "Shopify Plus", "eCommerce", "Formación IA para empresas"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#f6f7f5; --surface:#ffffff; --surface2:#eef1ee; --ink:#16211b; --muted:#55645b;
+    --line:#d9dfd9; --accent:#0e7a4f; --accent-ink:#ffffff; --accent-soft:#e2f0e8;
+    --warn:#8a5a12; --warn-soft:#f7ecd4; --shadow:0 18px 44px rgba(22,33,27,.10);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101613; --surface:#171f1a; --surface2:#1d2821; --ink:#ecf2ed; --muted:#a7b5ab;
+      --line:#2b3830; --accent:#35c287; --accent-ink:#0b1711; --accent-soft:#1d3528;
+      --warn:#e8c37a; --warn-soft:#37301c; --shadow:0 18px 44px rgba(0,0,0,.38);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0}
+  h2{font-size:clamp(1.75rem,4vw,2.5rem);font-weight:800}
+  h3{font-size:1.18rem;font-weight:700}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:62ch}
+  section{padding:72px 0}
+  .sec-head{display:grid;gap:12px;margin-bottom:36px;max-width:760px}
+  .kicker{font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:600}
+
+  /* Nav */
+  header{
+    position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:18px;min-height:64px}
+  .brand{display:flex;align-items:center;text-decoration:none;color:var(--ink);min-height:44px}
+  .wordmark{display:block;font-weight:800;letter-spacing:-.045em;font-size:1.5rem;line-height:1.05}
+  .wordmark .wi{position:relative;display:inline-block}
+  .wordmark .wi svg{position:absolute;left:50%;bottom:.72em;width:.42em;height:.42em;transform:translateX(-50%);color:var(--accent)}
+  .brand small{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em;line-height:1.2;margin-top:3px}
+  .nav-links{display:flex;gap:4px;margin-left:auto;align-items:center}
+  .nav-links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+  .nav-links a:hover{background:var(--surface2)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;
+    padding:12px 22px;border-radius:12px;border:1px solid transparent;cursor:pointer;
+    font:inherit;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .15s ease,background .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{filter:brightness(1.06)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--surface2)}
+  .btn-sm{min-height:44px;padding:9px 18px;font-size:.95rem}
+  .menu-btn{display:none;margin-left:auto;background:var(--surface);border:1px solid var(--line);color:var(--ink);border-radius:10px;min-width:44px;min-height:44px;font-size:1.15rem;cursor:pointer}
+  @media (max-width:860px){
+    .menu-btn{display:block}
+    .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 22px 18px;gap:2px}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:12px 10px}
+    .nav-links .btn{margin-top:8px}
+  }
+
+  /* Hero */
+  .hero{padding:64px 0 56px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+  .hero h1{font-size:clamp(2.15rem,5.4vw,3.5rem);font-weight:800}
+  .hero h1 .hl{color:var(--accent)}
+  .hero-sub{margin-top:20px;font-size:1.14rem;color:var(--muted);max-width:54ch}
+  .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+  .hero-note{margin-top:18px;color:var(--muted);font-size:.94rem;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+  .hero-note b{color:var(--ink)}
+  .draft-tag{display:inline-block;background:var(--warn-soft);color:var(--warn);font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
+
+  /* Example workflow panel */
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:24px}
+  .panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .panel-head b{font-size:.98rem}
+  .panel-head span{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  .flow{display:grid;gap:0}
+  .flow-step{display:grid;grid-template-columns:34px 1fr;gap:14px;position:relative;padding-bottom:20px}
+  .flow-step:last-child{padding-bottom:0}
+  .flow-step::before{content:"";position:absolute;left:16px;top:36px;bottom:2px;width:2px;background:var(--line)}
+  .flow-step:last-child::before{display:none}
+  .flow-num{width:34px;height:34px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.85rem;z-index:1}
+  .flow-step b{display:block;font-size:1rem}
+  .flow-step p{color:var(--muted);font-size:.94rem}
+  .bubble{margin-top:8px;background:var(--surface2);border-radius:12px 12px 12px 4px;padding:10px 14px;font-size:.93rem;max-width:92%}
+  .bubble.out{background:var(--accent-soft);border-radius:12px 12px 4px 12px;margin-left:auto}
+  .panel-foot{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+
+  /* Strip */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+  .strip-in{display:flex;flex-wrap:wrap;gap:10px 34px;padding:18px 0;font-weight:600;font-size:.98rem}
+  .strip-in span{display:inline-flex;align-items:center;gap:9px}
+  .strip-in span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+
+  /* Problems */
+  .prob-list{border-top:1px solid var(--line)}
+  .prob{display:grid;grid-template-columns:64px 1fr 1fr;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);align-items:start}
+  @media (max-width:760px){.prob{grid-template-columns:44px 1fr}.prob .fix{grid-column:2}}
+  .prob .n{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-weight:600;padding-top:3px}
+  .prob p{color:var(--muted);font-size:.98rem;margin-top:6px}
+  .prob .fix{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.95rem}
+  .prob .fix b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);font-family:"IBM Plex Mono",monospace;margin-bottom:4px}
+
+  /* Services */
+  .services{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+  @media (max-width:860px){.svc-grid{grid-template-columns:1fr}}
+  .svc{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg)}
+  .svc.featured{background:var(--ink);color:var(--bg);border-color:var(--ink);grid-row:span 2;display:flex;flex-direction:column}
+  @media (prefers-color-scheme: dark){.svc.featured{background:var(--accent-soft);color:var(--ink);border-color:var(--line)}}
+  .svc .tag{font-family:"IBM Plex Mono",monospace;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--accent);font-weight:600;display:block;margin-bottom:12px}
+  .svc p{color:var(--muted);margin-top:10px;font-size:.99rem}
+  .svc.featured p{color:inherit;opacity:.82}
+  .svc ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:9px;font-size:.97rem}
+  .svc li{padding-left:26px;position:relative}
+  .svc li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .svc .foot{margin-top:auto;padding-top:22px;font-size:.92rem;opacity:.85}
+
+  /* Pricing */
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+  @media (max-width:900px){.price-grid{grid-template-columns:1fr}}
+  .price{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;display:flex;flex-direction:column}
+  .price.main{border:2px solid var(--accent);position:relative}
+  .price .badge{position:absolute;top:-14px;left:24px;background:var(--accent);color:var(--accent-ink);font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px}
+  .price h3{margin-bottom:6px}
+  .price .for{color:var(--muted);font-size:.94rem;min-height:3em}
+  .amount{font-size:2rem;font-weight:800;letter-spacing:-.02em;margin:18px 0 2px}
+  .amount small{font-size:.95rem;font-weight:500;color:var(--muted)}
+  .price ul{margin:18px 0 24px;padding:0;list-style:none;display:grid;gap:10px;font-size:.96rem}
+  .price li{padding-left:26px;position:relative}
+  .price li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .price .btn{margin-top:auto;width:100%}
+  .price-note{margin-top:20px;color:var(--muted);font-size:.93rem;max-width:78ch}
+
+  /* Sectors */
+  .sectors{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+  .tab{font:inherit;font-weight:600;font-size:.98rem;min-height:48px;padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+  .tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .sector-panel{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:var(--bg);display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
+  @media (max-width:820px){.sector-panel{grid-template-columns:1fr;gap:18px;padding:24px}}
+  .sector-panel .pain{color:var(--muted);margin-top:10px}
+  .sector-panel ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+  .sector-panel li{padding-left:26px;position:relative;font-size:.99rem}
+  .sector-panel li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .sector-panel li b{display:block}
+
+  /* Process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:540px){.steps{grid-template-columns:1fr}}
+  .step{padding:28px 24px 8px 0}
+  .step .n{font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--accent);font-weight:600}
+  .step h3{margin:10px 0 8px}
+  .step p{color:var(--muted);font-size:.96rem}
+  .principles{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px 44px}
+  @media (max-width:760px){.principles{grid-template-columns:1fr;padding:24px}}
+  .principles h3{grid-column:1/-1;margin-bottom:6px}
+  .principles p{font-size:.98rem;padding-left:26px;position:relative}
+  .principles p::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .principles p span{color:var(--muted)}
+
+  /* About */
+  .about{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:start}
+  @media (max-width:820px){.about-grid{grid-template-columns:1fr;gap:26px}}
+  .id-card{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .monogram{width:64px;height:64px;border-radius:16px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;font-size:1.4rem;margin-bottom:16px}
+  .id-card b{font-size:1.12rem;display:block;line-height:1.3}
+  .id-card .role{color:var(--muted);font-size:.93rem;margin-top:4px}
+  .id-card ul{margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:8px;font-size:.92rem}
+  .about-text p{color:var(--muted);margin-bottom:16px;max-width:66ch}
+  .about-text p b{color:var(--ink)}
+  .zones{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+  .zone{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;font-size:.92rem;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+
+  /* FAQ */
+  .faq{border-top:1px solid var(--line);max-width:860px}
+  details{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:700;font-size:1.05rem;padding:20px 44px 20px 0;position:relative;list-style:none;min-height:48px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:400;color:var(--accent)}
+  details[open] summary::after{content:"–"}
+  details .ans{color:var(--muted);padding:0 0 22px;max-width:70ch}
+  details .ans p+p{margin-top:10px}
+
+  /* Contact */
+  .contact{background:var(--ink);color:var(--bg)}
+  @media (prefers-color-scheme: dark){.contact{background:var(--surface2);color:var(--ink)}}
+  .contact .lead{color:inherit;opacity:.78}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+  @media (max-width:900px){.contact-grid{grid-template-columns:1fr;gap:34px}}
+  .contact-lines{margin-top:30px;display:grid;gap:16px;font-size:1rem}
+  .contact-lines .lbl{font-family:"IBM Plex Mono",monospace;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;opacity:.65;display:block;margin-bottom:2px}
+  .pending{color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:1px 8px;font-family:"IBM Plex Mono",monospace;font-size:.8rem;font-weight:600;white-space:nowrap}
+  form{background:var(--surface);color:var(--ink);border-radius:var(--radius);padding:30px;display:grid;gap:16px}
+  @media (max-width:540px){form{padding:22px}}
+  label{font-weight:600;font-size:.95rem;display:grid;gap:7px}
+  input,select,textarea{
+    font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);
+    border:1px solid var(--line);border-radius:11px;padding:13px 15px;min-height:50px;width:100%;
+  }
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .form-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .form-btns .btn{flex:1;min-width:170px}
+  .form-msg{font-size:.92rem;color:var(--muted);min-height:1.4em}
+  .form-msg.ok{color:var(--accent);font-weight:600}
+
+  footer{padding:44px 0 56px;border-top:1px solid var(--line);background:var(--bg)}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:26px 60px;justify-content:space-between}
+  .foot-grid p{color:var(--muted);font-size:.92rem;max-width:52ch;margin-top:10px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:6px 22px;align-content:flex-start}
+  .foot-links a{color:var(--ink);text-decoration:none;font-size:.94rem;padding:8px 2px;min-height:40px;display:inline-flex;align-items:center}
+  .foot-links a:hover{color:var(--accent)}
+  .foot-base{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Efikora, inicio">
+      <span><span class="wordmark" aria-hidden="true">ef<span class="wi">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z" fill="currentColor"/></svg></span>kora</span><small>Eficiencia + inteligencia para pymes</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#sectores">Sectores</a>
+      <a href="#proceso">Cómo trabajo</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="btn btn-primary btn-sm" href="#contacto">Pedir diagnóstico</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Consultor IA · Presencial en Cantabria · Online en toda España</p>
+        <h1 style="margin-top:16px">IA práctica para negocios que quieren <span class="hl">vender más</span> y perder menos tiempo.</h1>
+        <p class="hero-sub">Ayudo a pymes poco digitalizadas a montar lo básico con inteligencia artificial: responder clientes sin estar pegado al móvil, enviar presupuestos en minutos y que ningún seguimiento comercial se quede en el olvido. Sin jerga, sin humo y con los precios publicados.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contacto">Cuéntame tu caso</a>
+          <a class="btn btn-ghost" href="#precios">Ver precios</a>
+        </div>
+        <p class="hero-note"><span>Presencial en <b>Torrelavega, el Besaya y Santander</b>. <b>Online para el resto de España</b>, estés donde estés.</span></p>
+      </div>
+
+      <div class="panel" aria-label="Ejemplo de cómo funciona la atención al cliente con IA">
+        <div class="panel-head"><b>Así funciona, en la práctica</b><span>Ejemplo</span></div>
+        <div class="flow">
+          <div class="flow-step">
+            <span class="flow-num">1</span>
+            <div>
+              <b>Un cliente escribe por WhatsApp</b>
+              <div class="bubble">«Hola, ¿tenéis hueco esta semana? ¿Cuánto cuesta?»</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">2</span>
+            <div>
+              <b>La IA prepara la respuesta con tu información</b>
+              <p>Precios, horarios y condiciones que tú has aprobado antes. Nada inventado.</p>
+              <div class="bubble out">«Hola, sí: jueves o viernes por la mañana. El precio es… ¿Te reservo?»</div>
+            </div>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">3</span>
+            <div>
+              <b>Tú apruebas o corriges en un toque</b>
+              <p>Al principio revisas todo. Cuando el sistema acierta siempre, decides qué sale solo y qué no.</p>
+            </div>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">4</span>
+            <div>
+              <b>Si no contesta, hay seguimiento</b>
+              <p>A los dos días, un recordatorio educado. El cliente que se enfría es venta que se pierde.</p>
+            </div>
+          </div>
+        </div>
+        <p class="panel-foot">El mismo esquema sirve para presupuestos, reseñas de Google y correos repetitivos. Empezamos por el proceso que más tiempo te quita.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap strip-in">
+      <span>Precios publicados</span>
+      <span>Presupuesto cerrado antes de empezar</span>
+      <span>Sin permanencia</span>
+      <span>Online en toda España</span>
+      <span>En lenguaje normal, sin jerga</span>
+      <span>Trato directo, sin comerciales</span>
+    </div>
+  </div>
+
+  <!-- PROBLEMAS -->
+  <section aria-labelledby="problemas-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">El punto de partida habitual</p>
+        <h2 id="problemas-t">Tu negocio funciona. Lo que falla es el tiempo.</h2>
+        <p class="lead">La mayoría de pymes con las que hablo no tienen un problema de clientes: tienen un problema de horas. Todo pasa por una persona, y esa persona no da abasto.</p>
+      </div>
+      <div class="prob-list">
+        <article class="prob">
+          <span class="n">01</span>
+          <div>
+            <h3>WhatsApp sin orden</h3>
+            <p>Consultas a cualquier hora, respuestas que se repiten cada día y mensajes que se quedan sin contestar porque estabas atendiendo a otra persona.</p>
+          </div>
+          <div class="fix"><b>Con IA</b>Respuestas preparadas con tu información, listas para aprobar. El cliente recibe contestación en minutos, no al día siguiente.</div>
+        </article>
+        <article class="prob">
+          <span class="n">02</span>
+          <div>
+            <h3>Presupuestos a mano, de noche</h3>
+            <p>Cada presupuesto es abrir un documento, copiar, cambiar datos y rezar para no equivocarte en un precio. Y mientras tanto, el cliente espera.</p>
+          </div>
+          <div class="fix"><b>Con IA</b>Plantilla inteligente que genera el presupuesto desde cuatro datos. Lo revisas y lo envías el mismo día.</div>
+        </article>
+        <article class="prob">
+          <span class="n">03</span>
+          <div>
+            <h3>Seguimiento que se pierde</h3>
+            <p>Envías el presupuesto y no vuelves a saber nada. No porque el cliente diga que no, sino porque nadie le ha vuelto a escribir.</p>
+          </div>
+          <div class="fix"><b>Con IA</b>Recordatorios automáticos y una lista clara de quién está pendiente de qué. Sin depender de tu memoria.</div>
+        </article>
+        <article class="prob">
+          <span class="n">04</span>
+          <div>
+            <h3>Reseñas y Google abandonados</h3>
+            <p>La ficha de Google con datos viejos, reseñas sin responder y clientes que te buscan y encuentran a la competencia.</p>
+          </div>
+          <div class="fix"><b>Con IA</b>Ficha al día, respuestas a reseñas con tu tono y contenido sencillo para que te encuentren en tu zona.</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios" aria-labelledby="servicios-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Servicios</p>
+        <h2 id="servicios-t">Automatización IA para pymes, empezando por lo que vende</h2>
+        <p class="lead">Casi todo el mundo te ofrecerá automatizar facturas y correos internos. Está bien, pero no trae clientes. Mi orden es el contrario: primero lo que toca al cliente y a la venta; después, lo demás.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc featured">
+          <span class="tag">Lo primero · Atención y venta</span>
+          <h3>Atención al cliente con IA</h3>
+          <p>WhatsApp, correo y reseñas de Google atendidos con respuestas preparadas a partir de tu información real: precios, horarios, servicios y condiciones. Tú marcas qué se puede decir y apruebas lo delicado.</p>
+          <ul>
+            <li>Respuestas a preguntas frecuentes en minutos</li>
+            <li>Reseñas respondidas con criterio, también las malas</li>
+            <li>Derivación a una persona cuando el caso lo pide</li>
+            <li>Registro de cada conversación para no perder nada</li>
+          </ul>
+          <p class="foot">Es el servicio que más rápido se nota: menos móvil, clientes mejor atendidos.</p>
+        </article>
+        <article class="svc">
+          <span class="tag">Presupuestos y seguimiento</span>
+          <h3>Presupuestos y seguimiento comercial</h3>
+          <p>Presupuestos generados desde una plantilla inteligente y seguimiento automático de quien no ha contestado. Cobrar antes empieza por presupuestar antes.</p>
+          <ul>
+            <li>Presupuesto listo el mismo día</li>
+            <li>Recordatorios sin tener que acordarte</li>
+            <li>Lista de oportunidades pendientes, clara</li>
+          </ul>
+        </article>
+        <article class="svc">
+          <span class="tag">Captación básica</span>
+          <h3>Que te encuentren en Google</h3>
+          <p>Ficha de Google completa y al día, contenido sencillo generado con IA y revisado por ti, y campañas pequeñas solo si tienen sentido para tu negocio.</p>
+          <ul>
+            <li>Google Business Profile optimizado para tu zona</li>
+            <li>Publicaciones y textos sin dedicarle las tardes</li>
+            <li>Sin gastar en anuncios por gastar</li>
+          </ul>
+        </article>
+        <article class="svc" style="grid-column:1/-1">
+          <span class="tag">Formación IA para empresas · Presencial u online</span>
+          <h3>Formación práctica para tu equipo</h3>
+          <p>Dos sesiones con tu equipo, con vuestros casos reales: redactar correos, resumir documentos, preparar presupuestos y atender consultas usando ChatGPT o Claude sin miedo y sin meter datos sensibles donde no deben estar. Salís sabiendo usarlo en vuestro trabajo diario, no con teoría.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECIOS -->
+  <section id="precios" aria-labelledby="precios-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Precios publicados</p>
+        <h2 id="precios-t">Sabes lo que cuesta antes de llamarme</h2>
+        <p class="lead">Nada de «diagnóstico gratuito» para luego venderte a ciegas. Estos son los rangos reales; el presupuesto final es cerrado y lo apruebas antes de empezar.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price">
+          <h3>Auditoría IA</h3>
+          <p class="for">Para saber por dónde empezar sin comprometerte a nada más.</p>
+          <p class="amount">290&nbsp;€ <small>pago único</small></p>
+          <ul>
+            <li>Sesión de trabajo sobre tu negocio (presencial u online)</li>
+            <li>Mapa de procesos: qué se puede automatizar y qué no merece la pena</li>
+            <li>Plan priorizado con costes estimados por paso</li>
+            <li>Se descuenta íntegro si implantas en los 30 días siguientes</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contacto">Pedir auditoría</a>
+        </article>
+        <article class="price main">
+          <span class="badge">El paso habitual</span>
+          <h3>Implantación de un proceso</h3>
+          <p class="for">Montamos una cosa, bien hecha: atención por WhatsApp, presupuestos o seguimiento.</p>
+          <p class="amount">750–1.500&nbsp;€ <small>según alcance</small></p>
+          <ul>
+            <li>Un proceso completo, funcionando con tus datos</li>
+            <li>Formación para que lo uses sin depender de mí</li>
+            <li>Documentación sencilla de cómo funciona</li>
+            <li>Presupuesto cerrado tras la auditoría, sin sorpresas</li>
+          </ul>
+          <a class="btn btn-primary" href="#contacto">Empezar por la auditoría</a>
+        </article>
+        <article class="price">
+          <h3>Acompañamiento mensual</h3>
+          <p class="for">Para seguir mejorando sin contratar a nadie en plantilla.</p>
+          <p class="amount">150–300&nbsp;€ <small>/ mes</small></p>
+          <ul>
+            <li>Ajustes y mejoras de lo ya implantado</li>
+            <li>Un proceso nuevo pequeño cada cierto tiempo</li>
+            <li>Soporte directo, sin tickets ni esperas</li>
+            <li>Sin permanencia: lo dejas cuando quieras</li>
+          </ul>
+          <a class="btn btn-ghost" href="#contacto">Preguntar por el plan</a>
+        </article>
+      </div>
+      <p class="price-note">Precios orientativos sin IVA. El importe exacto depende del alcance y queda fijado por escrito en el presupuesto, antes de empezar. Si tu caso no encaja en ninguno de los tres, te lo digo y vemos la forma más sencilla de resolverlo — o si no merece la pena hacerlo.</p>
+    </div>
+  </section>
+
+  <!-- SECTORES -->
+  <section class="sectors" id="sectores" aria-labelledby="sectores-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Sectores</p>
+        <h2 id="sectores-t">IA para clínicas, talleres, comercio y despachos</h2>
+        <p class="lead">Cada negocio pierde el tiempo en un sitio distinto. Esto es lo que suelo montar en cada uno:</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Sectores">
+        <button class="tab" role="tab" id="tab-clinicas" aria-selected="true" aria-controls="panel-sector" data-sector="clinicas">Clínicas</button>
+        <button class="tab" role="tab" id="tab-talleres" aria-selected="false" aria-controls="panel-sector" data-sector="talleres">Talleres</button>
+        <button class="tab" role="tab" id="tab-comercio" aria-selected="false" aria-controls="panel-sector" data-sector="comercio">Comercio</button>
+        <button class="tab" role="tab" id="tab-despachos" aria-selected="false" aria-controls="panel-sector" data-sector="despachos">Despachos y hostelería</button>
+      </div>
+      <div class="sector-panel" id="panel-sector" role="tabpanel" aria-labelledby="tab-clinicas">
+        <div>
+          <h3 id="sector-title">Clínicas dentales, de fisio y estética</h3>
+          <p class="pain" id="sector-pain">El teléfono y el WhatsApp interrumpen todo el día, y los huecos que se quedan libres por cancelaciones son dinero perdido.</p>
+        </div>
+        <ul id="sector-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO -->
+  <section id="proceso" aria-labelledby="proceso-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Cómo trabajo</p>
+        <h2 id="proceso-t">Cuatro pasos, sin letra pequeña</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="n">Paso 1</span>
+          <h3>Auditoría</h3>
+          <p>Nos sentamos, miramos cómo trabajas hoy y detectamos dónde se va el tiempo. Sales con un plan priorizado, hagas lo que hagas después.</p>
+        </article>
+        <article class="step">
+          <span class="n">Paso 2</span>
+          <h3>Propuesta cerrada</h3>
+          <p>Qué se monta, cuánto cuesta y en qué plazo. Por escrito y sin partidas abiertas. Si no te encaja, no pasa nada.</p>
+        </article>
+        <article class="step">
+          <span class="n">Paso 3</span>
+          <h3>Implantación</h3>
+          <p>Lo dejo funcionando con tu información real y lo probamos juntos con casos de verdad antes de darlo por bueno.</p>
+        </article>
+        <article class="step">
+          <span class="n">Paso 4</span>
+          <h3>Formación y entrega</h3>
+          <p>Te enseño a usarlo y a ajustarlo. Las cuentas y los datos son tuyos; si un día dejas de trabajar conmigo, todo sigue funcionando.</p>
+        </article>
+      </div>
+      <div class="principles">
+        <h3>Compromisos, por escrito en el presupuesto</h3>
+        <p>Presupuesto cerrado <span>— el precio no crece a mitad de camino.</span></p>
+        <p>Sin permanencia <span>— el acompañamiento mensual se cancela cuando quieras.</span></p>
+        <p>Tus datos son tuyos <span>— cuentas a tu nombre y documentación de todo lo montado.</span></p>
+        <p>Sin promesas de resultados <span>— te digo qué puede hacer la IA en tu caso y qué no.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi" aria-labelledby="sobre-t">
+    <div class="wrap about-grid">
+      <div class="id-card">
+        <div class="monogram" aria-hidden="true">NP</div>
+        <b>Nacho Prieto Junco</b>
+        <p class="role">Director de eCommerce y Marketing · Consultor IA</p>
+        <ul>
+          <li>eCommerce y growth en retail</li>
+          <li>Shopify Plus y expansión internacional</li>
+          <li>IA aplicada a negocio real, cada día</li>
+          <li>Base en Cantabria · clientes online en toda España</li>
+        </ul>
+      </div>
+      <div class="about-text">
+        <p class="kicker">Sobre mí</p>
+        <h2 id="sobre-t" style="margin:12px 0 20px">No vendo IA. La uso para vender.</h2>
+        <p>Soy <b>director de eCommerce y marketing</b> en una empresa de retail: tienda online sobre Shopify Plus, captación, crecimiento y expansión internacional. La inteligencia artificial no es mi discurso comercial; es una herramienta que uso a diario para atender clientes, generar contenido, analizar datos y quitar trabajo repetitivo de encima.</p>
+        <p>Efikora es mi proyecto de consultoría para <b>negocios tradicionales</b> que funcionan bien pero van justos de tiempo y de digitalización. No necesitas una transformación digital ni un departamento de tecnología: necesitas cuatro cosas bien montadas y alguien que te enseñe a usarlas.</p>
+        <p>Trato directo conmigo, sin intermediarios ni comerciales. Si lo que necesitas no es IA sino otra cosa, te lo diré en la primera conversación.</p>
+        <div class="zones" aria-label="Zonas de trabajo">
+          <span class="zone">Torrelavega y el Besaya · presencial</span>
+          <span class="zone">Santander · presencial</span>
+          <span class="zone">Resto de España · online</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="preguntas" aria-labelledby="faq-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2 id="faq-t">Lo que todo el mundo pregunta</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Cuánto cuesta implantar IA en una pyme pequeña?</summary>
+          <div class="ans"><p>La auditoría inicial son 290&nbsp;€ y se descuenta si sigues adelante. Implantar un proceso completo (por ejemplo, la atención por WhatsApp) suele estar entre 750 y 1.500&nbsp;€ según el alcance, con presupuesto cerrado antes de empezar. El acompañamiento posterior, si lo quieres, va de 150 a 300&nbsp;€ al mes sin permanencia. Precios sin IVA.</p></div>
+        </details>
+        <details>
+          <summary>¿Cuánto se tarda?</summary>
+          <div class="ans"><p>La auditoría se hace en una sesión y el plan lo tienes en pocos días. Una implantación típica está funcionando en dos o tres semanas, dependiendo de lo rápido que puedas revisar y aprobar los textos y datos que usa el sistema. El plazo concreto va en el presupuesto.</p></div>
+        </details>
+        <details>
+          <summary>No sé nada de tecnología. ¿Esto es para mí?</summary>
+          <div class="ans"><p>Sí, de hecho es el perfil habitual. Todo queda montado para que lo uses desde el móvil o el correo que ya usas, y la formación está incluida. Si algo requiere saber de tecnología, es que está mal montado.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué pasa con los datos de mis clientes?</summary>
+          <div class="ans"><p>Las cuentas se crean a tu nombre y los datos son tuyos. Se usan herramientas con garantías europeas de protección de datos, no se mete información sensible donde no debe estar y en la formación vemos qué se puede compartir con una IA y qué no. Si tu sector tiene requisitos especiales (salud, por ejemplo), lo revisamos en la auditoría antes de montar nada.</p></div>
+        </details>
+        <details>
+          <summary>¿La IA va a atender a mis clientes sin que yo me entere?</summary>
+          <div class="ans"><p>Solo si tú lo decides. Lo habitual es empezar en modo borrador: la IA prepara la respuesta y tú la apruebas con un toque. Cuando compruebas que acierta, puedes dejar que responda sola a lo rutinario y que te pase a ti lo delicado. Tú marcas el límite.</p></div>
+        </details>
+        <details>
+          <summary>¿Se puede pagar con el Kit Digital u otras ayudas?</summary>
+          <div class="ans"><p>Es una posibilidad a estudiar según tu caso y las convocatorias abiertas en tu comunidad autónoma en cada momento. En la auditoría lo miramos: si encaja, te ayudo a plantearlo; si no, el proyecto está pensado para que se pague solo con el tiempo que ahorra, sin depender de una subvención.</p></div>
+        </details>
+        <details>
+          <summary>¿Trabajas solo en Cantabria?</summary>
+          <div class="ans"><p>No. Mi base está en el Besaya y trabajo presencialmente en Torrelavega y Santander, pero fuera de Cantabria trabajo online con negocios de toda España: la auditoría, la implantación y la formación se hacen por videollamada sin perder nada por el camino. De hecho, casi todo lo que monto funciona en la nube, así que la distancia no es un problema.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto" aria-labelledby="contacto-t">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker">Contacto</p>
+        <h2 id="contacto-t" style="margin:12px 0 16px">Cuéntame qué te quita el tiempo</h2>
+        <p class="lead">Sin compromiso y sin discurso comercial. Me cuentas cómo trabajas hoy y te digo, con franqueza, si la IA te puede ayudar y por dónde empezaríamos. Si no encaja, también te lo digo.</p>
+        <div class="contact-lines">
+          <p><span class="lbl">Correo</span>hola@efikora.com <span class="pending">[pendiente]</span></p>
+          <p><span class="lbl">WhatsApp</span>+34 6XX XXX XXX <span class="pending">[pendiente]</span></p>
+          <p><span class="lbl">Zona</span>Torrelavega y Santander presencial · Online en toda España</p>
+        </div>
+      </div>
+      <form id="contactForm" novalidate>
+        <label>Tu nombre
+          <input type="text" id="f-nombre" name="nombre" autocomplete="name" placeholder="Cómo te llamas" required />
+        </label>
+        <label>Tu negocio
+          <input type="text" id="f-negocio" name="negocio" autocomplete="organization" placeholder="Nombre y tipo de negocio" required />
+        </label>
+        <label>¿Qué te interesa?
+          <select id="f-interes" name="interes">
+            <option>Auditoría IA (290 €)</option>
+            <option>Atención al cliente con IA</option>
+            <option>Presupuestos y seguimiento comercial</option>
+            <option>Captación en Google</option>
+            <option>Formación IA para mi equipo</option>
+            <option>No lo sé, quiero que me orientes</option>
+          </select>
+        </label>
+        <label>¿Qué tarea te quita más tiempo hoy?
+          <textarea id="f-mensaje" name="mensaje" placeholder="Ej.: contesto WhatsApps todo el día y los presupuestos los hago de noche…" required></textarea>
+        </label>
+        <div class="form-btns">
+          <button class="btn btn-primary" type="submit">Preparar correo</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">Copiar mensaje</button>
+        </div>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Efikora, inicio">
+          <span><span class="wordmark" aria-hidden="true">ef<span class="wi">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z" fill="currentColor"/></svg></span>kora</span><small>Eficiencia + inteligencia para pymes</small></span>
+        </a>
+        <p>Consultoría IA para pymes, presencial en Torrelavega y Santander y online en toda España: atención al cliente, presupuestos y seguimiento comercial, captación en Google y formación IA para equipos.</p>
+      </div>
+      <nav class="foot-links" aria-label="Pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#precios">Precios</a>
+        <a href="#sectores">Sectores</a>
+        <a href="#proceso">Cómo trabajo</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#preguntas">Preguntas frecuentes</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Efikora · Nacho Prieto Junco</span>
+      <span><span class="draft-tag">BORRADOR</span> Datos de contacto provisionales, pendientes de sustituir.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  // Año en el pie
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Menú móvil
+  var menuBtn = document.getElementById("menuBtn");
+  var navLinks = document.getElementById("navLinks");
+  menuBtn.addEventListener("click", function(){
+    var open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+  });
+  navLinks.addEventListener("click", function(e){
+    if (e.target.tagName === "A") {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // Sectores
+  var SECTORS = {
+    clinicas: {
+      title: "Clínicas dentales, de fisio y estética",
+      pain: "El teléfono y el WhatsApp interrumpen todo el día, y los huecos que se quedan libres por cancelaciones son dinero perdido.",
+      items: [
+        ["Citas y recordatorios", "Confirmaciones y recordatorios automáticos para reducir las citas a las que nadie aparece."],
+        ["Primera respuesta inmediata", "Precios orientativos, horarios y cómo llegar, contestados en minutos aunque estés en consulta."],
+        ["Reseñas que traen pacientes", "Respuesta cuidada a cada reseña de Google y petición amable de reseña tras la visita."]
+      ]
+    },
+    talleres: {
+      title: "Talleres y servicios técnicos",
+      pain: "Presupuestos que salen tarde, clientes llamando para preguntar cómo va su coche y seguimiento que depende de acordarte.",
+      items: [
+        ["Presupuestos el mismo día", "Plantilla inteligente con tus tarifas: rellenas cuatro datos y el presupuesto sale listo para enviar."],
+        ["Estado del trabajo sin llamadas", "Avisos automáticos al cliente cuando el trabajo avanza o está terminado."],
+        ["Seguimiento de presupuestos", "Recordatorio educado a quien no ha contestado, antes de que se vaya a otro taller."]
+      ]
+    },
+    comercio: {
+      title: "Comercio y tienda online pequeña",
+      pain: "Consultas repetidas sobre stock, envíos y devoluciones, y una ficha de Google que no trabaja para ti.",
+      items: [
+        ["Atención que vende", "Respuestas rápidas sobre producto, stock y plazos, con recomendación cuando encaja."],
+        ["Google al día", "Ficha completa, fotos, horarios y reseñas respondidas para aparecer cuando buscan en tu zona."],
+        ["Contenido sin dedicarle tardes", "Textos de producto y publicaciones generados con IA y revisados por ti en minutos."]
+      ]
+    },
+    despachos: {
+      title: "Despachos, asesorías y hostelería",
+      pain: "Correos repetitivos, documentación que hay que perseguir y reservas o consultas que llegan fuera de hora.",
+      items: [
+        ["Correo asistido", "Borradores de respuesta para lo repetitivo, listos para revisar y enviar."],
+        ["Perseguir papeles sin perseguir", "Recordatorios automáticos de documentación pendiente, con buen tono."],
+        ["Reservas y consultas fuera de hora", "Primera respuesta inmediata con la información clave y registro para el día siguiente."]
+      ]
+    }
+  };
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var panel = document.getElementById("panel-sector");
+  var sTitle = document.getElementById("sector-title");
+  var sPain = document.getElementById("sector-pain");
+  var sList = document.getElementById("sector-list");
+
+  function renderSector(key){
+    var s = SECTORS[key];
+    if (!s) return;
+    sTitle.textContent = s.title;
+    sPain.textContent = s.pain;
+    sList.innerHTML = "";
+    s.items.forEach(function(item){
+      var li = document.createElement("li");
+      var b = document.createElement("b");
+      b.textContent = item[0];
+      li.appendChild(b);
+      li.appendChild(document.createTextNode(item[1]));
+      sList.appendChild(li);
+    });
+    panel.setAttribute("aria-labelledby", "tab-" + key);
+    tabs.forEach(function(t){
+      t.setAttribute("aria-selected", t.getAttribute("data-sector") === key ? "true" : "false");
+    });
+  }
+  tabs.forEach(function(t){
+    t.addEventListener("click", function(){ renderSector(t.getAttribute("data-sector")); });
+  });
+  renderSector("clinicas");
+
+  // Contacto: prepara un correo o copia el mensaje (sin servidor)
+  var form = document.getElementById("contactForm");
+  var msg = document.getElementById("formMsg");
+  var CONTACT_EMAIL = "hola@efikora.com"; // [pendiente] sustituir por el correo real
+
+  function buildMessage(){
+    var nombre = document.getElementById("f-nombre").value.trim();
+    var negocio = document.getElementById("f-negocio").value.trim();
+    var interes = document.getElementById("f-interes").value;
+    var texto = document.getElementById("f-mensaje").value.trim();
+    if (!nombre || !negocio || !texto) return null;
+    return {
+      subject: "Consulta IA — " + negocio,
+      body: "Hola, soy " + nombre + " (" + negocio + ").\n\nMe interesa: " + interes + ".\n\nLo que más tiempo me quita hoy:\n" + texto + "\n\nGracias."
+    };
+  }
+  function showMsg(text, ok){
+    msg.textContent = text;
+    msg.className = "form-msg" + (ok ? " ok" : "");
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var m = buildMessage();
+    if (!m) { showMsg("Rellena tu nombre, tu negocio y qué te quita el tiempo.", false); return; }
+    var a = document.createElement("a");
+    a.href = "mailto:" + CONTACT_EMAIL +
+      "?subject=" + encodeURIComponent(m.subject) +
+      "&body=" + encodeURIComponent(m.body);
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    showMsg("Se ha abierto tu correo con el mensaje preparado. Solo tienes que enviarlo.", true);
+  });
+
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var m = buildMessage();
+    if (!m) { showMsg("Rellena tu nombre, tu negocio y qué te quita el tiempo.", false); return; }
+    var full = m.subject + "\n\n" + m.body;
+    function done(){ showMsg("Mensaje copiado. Pégalo donde quieras: correo o WhatsApp.", true); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(full).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = full;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (err) { showMsg("No se ha podido copiar. Selecciona el texto y cópialo a mano.", false); }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
